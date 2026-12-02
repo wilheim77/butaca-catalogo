@@ -1,40 +1,85 @@
 {
   "metas": [
     {
-      "id": "tt0412253",
+      "id": "tt5607976",
       "type": "series",
-      "name": "Veronica Mars",
+      "name": "La materia oscura",
       "posterShape": "poster",
-      "description": "Una estudiante investiga el asesinato de su mejor amiga mientras trabaja de detective privado en la agencia de su padre.\n\nEn familia",
-      "releaseInfo": "2004",
-      "poster": "https://image.tmdb.org/t/p/w342/vOdJETEueGgUqJR4UvwTdUoJhvO.jpg"
-    },
-    {
-      "id": "tt8778064",
-      "type": "series",
-      "name": "The Society",
-      "posterShape": "poster",
-      "description": "Los adolescentes de un pueblo deben crear su propia sociedad para sobrevivir cuando todos los adultos desaparecen sin explicación.\n\nEn familia",
+      "description": "Lyra investiga una conspiración entre magia, ciencia y niños desaparecidos en un universo paralelo lleno de misterio.\n\nEn familia",
       "releaseInfo": "2019",
-      "poster": "https://image.tmdb.org/t/p/w342/mxOlnFEQMpxjIltr9Ox06iyjjvK.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/ycS00ZlYjXKaqn424J4oC0HI7QQ.jpg"
     },
     {
-      "id": "tt1196946",
+      "id": "tt1405406",
       "type": "series",
-      "name": "El mentalista",
+      "name": "Crónicas vampíricas",
       "posterShape": "poster",
-      "description": "Un exmentalista usa su aguda capacidad de observación para resolver crímenes como asesor de la policía de California.\n\nEn familia",
-      "releaseInfo": "2008",
-      "poster": "https://image.tmdb.org/t/p/w342/zZEndCRk5mWKw7LB9kAAO4LcgRh.jpg"
+      "description": "Dos hermanos vampiros enamorados de la misma chica en un pueblo lleno de secretos sobrenaturales, basada en una novela.\n\nEn familia",
+      "releaseInfo": "2009",
+      "poster": "https://image.tmdb.org/t/p/w342/rKNnzmOA1REgxODY5wVe5UEr70w.jpg"
     },
     {
-      "id": "tt2249364",
+      "id": "tt0290223",
       "type": "series",
-      "name": "Broadchurch",
+      "name": "InuYasha",
       "posterShape": "poster",
-      "description": "La desaparición de un niño sacude a un pequeño pueblo costero en una investigación cargada de tensión, con David Tennant y Olivia Colman.\n\nEn familia",
-      "releaseInfo": "2013",
-      "poster": "https://image.tmdb.org/t/p/w342/2NhBFUTg5KVBmGwafxtLwVdsqrr.jpg"
+      "description": "Si Dragon Ball te enganchó, este anime suma viajes en el tiempo, espadas y un triángulo amoroso entre demonios y humanos.\n\nEn familia",
+      "releaseInfo": "2000",
+      "poster": "https://image.tmdb.org/t/p/w342/5pMVrmb6tGmNAH0sX7guM9WbrU3.jpg"
+    },
+    {
+      "id": "tt9288848",
+      "type": "series",
+      "name": "Pacific Rim: Tierra de nadie",
+      "posterShape": "poster",
+      "description": "En la línea de lo que te gustó de Futurama: robots gigantes contra kaijus en pura animación de acción.\n\nEn familia",
+      "releaseInfo": "2021",
+      "poster": "https://image.tmdb.org/t/p/w342/2Uxj8f5ONSL5vlGkxmCHBuUxbCa.jpg"
+    },
+    {
+      "id": "tt6257970",
+      "type": "series",
+      "name": "The End of the F***ing World",
+      "posterShape": "poster",
+      "description": "En la línea de Barry, que puntuaste con un 7: humor negro y un viaje por carretera entre dos adolescentes inadaptados.\n\nEn familia",
+      "releaseInfo": "2017",
+      "poster": "https://image.tmdb.org/t/p/w342/f1OV9xEJCZVYcYSDRr5xOD8NJw3.jpg"
+    },
+    {
+      "id": "tt6317068",
+      "type": "series",
+      "name": "Final Space",
+      "posterShape": "poster",
+      "description": "Recomendada junto a Futurama: un humano prisionero y un alienígena destructor de planetas se lanzan a salvar el universo.\n\nEn familia",
+      "releaseInfo": "2018",
+      "poster": "https://image.tmdb.org/t/p/w342/cf4chvwB40cEpsagSrRaEIqBFoG.jpg"
+    },
+    {
+      "id": "tt8050756",
+      "type": "series",
+      "name": "Casa Búho",
+      "posterShape": "poster",
+      "description": "Luz descubre un mundo de magia y brujería donde nada es lo que parece, con personajes muy ingeniosos.\n\nEn familia",
+      "releaseInfo": "2020",
+      "poster": "https://image.tmdb.org/t/p/w342/lE5OYF0axjCVtrxLMetA8i8QpZ8.jpg"
+    },
+    {
+      "id": "tt0409591",
+      "type": "series",
+      "name": "Naruto",
+      "posterShape": "poster",
+      "description": "Si Dragon Ball te enganchó con un 10, aquí un ninja marginado lucha por ganarse el respeto de su aldea.\n\nEn familia",
+      "releaseInfo": "2002",
+      "poster": "https://image.tmdb.org/t/p/w342/x7zcDJHGj0QBAiGncmUgPFu4VjU.jpg"
+    },
+    {
+      "id": "tt7587890",
+      "type": "series",
+      "name": "The Rookie",
+      "posterShape": "poster",
+      "description": "Un policía novato empieza de cero en Los Ángeles, con casos y persecuciones ágiles para ver en familia.\n\nEn familia",
+      "releaseInfo": "2018",
+      "poster": "https://image.tmdb.org/t/p/w342/g39Rn6PcZjK2yLzz5Z5oBKSpsZR.jpg"
     }
   ]
 }

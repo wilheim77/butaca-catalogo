@@ -1,67 +1,49 @@
 {
   "metas": [
     {
-      "id": "tt1759761",
+      "id": "tt0088634",
       "type": "series",
-      "name": "Veep",
+      "name": "Más allá de los límites de la realidad",
       "posterShape": "poster",
-      "description": "Sátira política feroz sobre una vicepresidenta torpe rodeada de asesores desastrosos, con el humor afilado y absurdo que tanto disfrutas.\n\nAlgo nuevo",
-      "releaseInfo": "2012",
-      "poster": "https://image.tmdb.org/t/p/w342/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg"
+      "description": "De Milius, al que le diste un 9 con Conan el bárbaro, una antología de ciencia ficción con historias autoconclusivas e inquietantes.\n\nAlgo nuevo",
+      "releaseInfo": "1985",
+      "poster": "https://image.tmdb.org/t/p/w342/5OYHoUEKE3RJMqiHcJ8XA5kB7bw.jpg"
     },
     {
-      "id": "tt0386950",
+      "id": "tt9735318",
       "type": "series",
-      "name": "Mayday Catástrofes Aéreas",
+      "name": "The Beatles: Get Back",
       "posterShape": "poster",
-      "description": "Cada episodio te hace reconstruir un desastre aéreo real y luego revela la investigación que explica qué falló.\n\nAlgo nuevo",
-      "releaseInfo": "2003",
-      "poster": "https://image.tmdb.org/t/p/w342/2uuVIAb4MtPmMNTpOyID5V8DzrU.jpg"
+      "description": "De Peter Jackson, al que le diste un 10 con El señor de los anillos, documental íntimo sobre los Beatles.\n\nAlgo nuevo",
+      "releaseInfo": "2021",
+      "poster": "https://image.tmdb.org/t/p/w342/nxy9fg1rT853P7zP7ZQGqRimiCS.jpg"
     },
     {
-      "id": "tt11093718",
+      "id": "tt2294189",
       "type": "series",
-      "name": "Imperio",
+      "name": "La caza",
       "posterShape": "poster",
-      "description": "Drama histórico turco sobre las guerras y alianzas del imperio otomano, con el peso bélico que tanto valoras en el cine histórico.\n\nAlgo nuevo",
-      "releaseInfo": "2019",
-      "poster": "https://image.tmdb.org/t/p/w342/6B4kOE4KYUVJfo2nXxp06p4Eivp.jpg"
+      "description": "Thriller psicológico irlandés sobre la caza de un asesino en serie, con una detective tan metódica como su presa.\n\nAlgo nuevo",
+      "releaseInfo": "2013",
+      "poster": "https://image.tmdb.org/t/p/w342/kR26GXWD98DPv0RKI7DJqMbtBFQ.jpg"
     },
     {
-      "id": "tt4378376",
+      "id": "tt3501074",
       "type": "series",
-      "name": "Babylon Berlin",
+      "name": "Madam Secretary",
       "posterShape": "poster",
-      "description": "Serie alemana ambientada en el Berlín de los años veinte, con un joven detective y la atmósfera de neo-noir que te atrae.\n\nAlgo nuevo",
+      "description": "Drama político sobre una ex asesora de la CIA que asume el cargo de Secretaria de Estado en crisis internacionales.\n\nAlgo nuevo",
+      "releaseInfo": "2014",
+      "poster": "https://image.tmdb.org/t/p/w342/6Nl1ablo4DNTLb4ZH7Mycz81AEt.jpg"
+    },
+    {
+      "id": "tt6473344",
+      "type": "series",
+      "name": "SEAL Team",
+      "posterShape": "poster",
+      "description": "Serie militar sobre un equipo de SEAL de la Marina entrenando y ejecutando misiones de alto riesgo.\n\nAlgo nuevo",
       "releaseInfo": "2017",
-      "poster": "https://image.tmdb.org/t/p/w342/jYShWyYllx9DhOS6d92mN2yVsbA.jpg"
-    },
-    {
-      "id": "tt5820976",
-      "type": "series",
-      "name": "El marginal",
-      "posterShape": "poster",
-      "description": "Serie argentina que te mete en una cárcel peligrosa: un expolicía infiltrado intenta resolver un secuestro sin ser descubierto.\n\nAlgo nuevo",
-      "releaseInfo": "2016",
-      "poster": "https://image.tmdb.org/t/p/w342/p1GFsUK5nCVHYNtjRxoGyfGdD9C.jpg"
-    },
-    {
-      "id": "tt0826760",
-      "type": "series",
-      "name": "The Killing: Crónica de un asesinato",
-      "posterShape": "poster",
-      "description": "Nordic noir danés que te sumerge en la investigación pausada de la inspectora Sarah Lund tras un asesinato, atmósfera gélida.\n\nAlgo nuevo",
-      "releaseInfo": "2007",
-      "poster": "https://image.tmdb.org/t/p/w342/fr2JGWd99W55MaPQpdAWP448S6K.jpg"
-    },
-    {
-      "id": "tt8001106",
-      "type": "series",
-      "name": "Giri/Haji: Deber/Deshonor",
-      "posterShape": "poster",
-      "description": "Te lleva entre Londres y Tokio: un policía busca a su hermano asesino mientras la yakuza mueve sus hilos en la sombra.\n\nAlgo nuevo",
-      "releaseInfo": "2019",
-      "poster": "https://image.tmdb.org/t/p/w342/aMhYWWI6ifbBMEOKxxOK4PGCy1g.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/6iSnec83UEMgLOXAtGYwaVNHLjR.jpg"
     }
   ]
 }

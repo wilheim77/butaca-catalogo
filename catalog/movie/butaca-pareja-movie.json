@@ -1,49 +1,76 @@
 {
   "metas": [
     {
-      "id": "tt12001534",
+      "id": "tt0780536",
       "type": "movie",
-      "name": "El club del crimen de los jueves",
+      "name": "Escondidos en Brujas",
       "posterShape": "poster",
-      "description": "Como el Sherlock Holmes que valoraste con un 8, aquí un grupo de jubilados resuelve un asesinato con humor negro.\n\nPara ver en pareja",
-      "releaseInfo": "2025",
-      "poster": "https://image.tmdb.org/t/p/w342/xJeCdbeaLgsEr5DkXD6T67eqZFT.jpg"
+      "description": "Dos sicarios exiliados en Brujas destilan humor negro y diálogo afilado, ideal para ver juntos y comentar después.\n\nPara ver en pareja",
+      "releaseInfo": "2008",
+      "poster": "https://image.tmdb.org/t/p/w342/i5xoTabhskqM6syMY2CDCb5WFDm.jpg"
     },
     {
-      "id": "tt7040874",
+      "id": "tt1536537",
       "type": "movie",
-      "name": "Un pequeño favor",
+      "name": "Siete hermanas",
       "posterShape": "poster",
-      "description": "Un thriller con comedia negra sobre la desaparición de una amiga, con ese tono irónico que tanto disfrutas.\n\nPara ver en pareja",
-      "releaseInfo": "2018",
-      "poster": "https://image.tmdb.org/t/p/w342/kBNMPKuVnsyLwUIE9fyOEQULBv6.jpg"
+      "description": "Si te gustó Blade Runner, esta distopía de superpoblación y conspiración mantiene el misterio con Noomi Rapace en siete papeles.\n\nPara ver en pareja",
+      "releaseInfo": "2017",
+      "poster": "https://image.tmdb.org/t/p/w342/At07X7YA9O8LSKhhtm82oCR9eTP.jpg"
+    },
+    {
+      "id": "tt2713180",
+      "type": "movie",
+      "name": "Corazones de acero",
+      "posterShape": "poster",
+      "description": "Si disfrutaste Doce del patíbulo, este pelotón de tanque liderado por Brad Pitt ofrece la misma camaradería bélica intensa.\n\nPara ver en pareja",
+      "releaseInfo": "2014",
+      "poster": "https://image.tmdb.org/t/p/w342/kbtH5G8L8REzy72LkLmKYoBVaGv.jpg"
+    },
+    {
+      "id": "tt0783640",
+      "type": "movie",
+      "name": "Con todos los honores",
+      "posterShape": "poster",
+      "description": "Si te marcó Apocalypse Now, esta historia real de heroísmo en Vietnam golpea con el mismo peso bélico.\n\nPara ver en pareja",
+      "releaseInfo": "2020",
+      "poster": "https://image.tmdb.org/t/p/w342/LxLwlh4cP3HNj8dnHqlf5BUCpZ.jpg"
+    },
+    {
+      "id": "tt17279496",
+      "type": "movie",
+      "name": "Civil War",
+      "posterShape": "poster",
+      "description": "Si te impactó La chaqueta metálica, este viaje de reporteros de guerra por una América dividida tiene la misma tensión bélica.\n\nPara ver en pareja",
+      "releaseInfo": "2024",
+      "poster": "https://image.tmdb.org/t/p/w342/q0oN2KVQ2W94YNwDGmqaYNmiOnR.jpg"
+    },
+    {
+      "id": "tt5761544",
+      "type": "movie",
+      "name": "Operación Kandahar",
+      "posterShape": "poster",
+      "description": "Si te gustó Apocalypse Now, aquí Gerard Butler corre contra el reloj en una misión encubierta de la CIA llena de acción.\n\nPara ver en pareja",
+      "releaseInfo": "2023",
+      "poster": "https://image.tmdb.org/t/p/w342/qE2EsMv37IjXLjc6ixOU3LeRtZl.jpg"
+    },
+    {
+      "id": "tt9777666",
+      "type": "movie",
+      "name": "La guerra del mañana",
+      "posterShape": "poster",
+      "description": "Si te entretuvo Buena suerte, pásalo bien, no mueras, esta invasión alienígena con viaje en el tiempo mantiene el pulso sin descanso.\n\nPara ver en pareja",
+      "releaseInfo": "2021",
+      "poster": "https://image.tmdb.org/t/p/w342/tzp6VzED2TBc02bkYoYnQa6r2OK.jpg"
     },
     {
       "id": "tt0025878",
       "type": "movie",
       "name": "La cena de los acusados",
       "posterShape": "poster",
-      "description": "Un detective y su esposa resuelven un caso de asesinato con ingenio y diálogo chispeante, puro misterio clásico.\n\nPara ver en pareja",
+      "description": "Un matrimonio detective resuelve un caso de asesinato con ingenio y chispa en esta comedia policiaca clásica en blanco y negro.\n\nPara ver en pareja",
       "releaseInfo": "1934",
       "poster": "https://image.tmdb.org/t/p/w342/bSTwEucUoveVCm4lhpDCZNbKKYf.jpg"
-    },
-    {
-      "id": "tt0106489",
-      "type": "movie",
-      "name": "Una historia del Bronx",
-      "posterShape": "poster",
-      "description": "Robert De Niro dirige y protagoniza este drama de mafia en el Bronx, como el Padrino que valoraste con un 9.\n\nPara ver en pareja",
-      "releaseInfo": "1993",
-      "poster": "https://image.tmdb.org/t/p/w342/mwW3SOA1SSxySZQRI7tx7Wo3kLy.jpg"
-    },
-    {
-      "id": "tt0056923",
-      "type": "movie",
-      "name": "Charada",
-      "posterShape": "poster",
-      "description": "Cary Grant y Audrey Hepburn protagonizan un misterio con intriga y humor, al estilo detectivesco clásico que más disfrutas.\n\nPara ver en pareja",
-      "releaseInfo": "1963",
-      "poster": "https://image.tmdb.org/t/p/w342/lttpLnsThCunHUHIl86FWBo5aNM.jpg"
     }
   ]
 }

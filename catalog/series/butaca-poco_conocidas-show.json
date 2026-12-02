@@ -1,22 +1,13 @@
 {
   "metas": [
     {
-      "id": "tt5249462",
+      "id": "tt15248880",
       "type": "series",
-      "name": "Desaparecido",
+      "name": "Hora de aventuras: Fionna y Cake",
       "posterShape": "poster",
-      "description": "Un dibujante viaja atrás en el tiempo para evitar un asesinato, misterio animado de deducción y segunda oportunidad.\n\nPoco conocidas",
-      "releaseInfo": "2016",
-      "poster": "https://image.tmdb.org/t/p/w342/kLHZO6bAiKaGFGrw0saoZS9ZTpV.jpg"
-    },
-    {
-      "id": "tt9735318",
-      "type": "series",
-      "name": "The Beatles: Get Back",
-      "posterShape": "poster",
-      "description": "De Peter Jackson, el director de la trilogía de El Señor de los Anillos, un documental íntimo sobre los Beatles.\n\nPoco conocidas",
-      "releaseInfo": "2021",
-      "poster": "https://image.tmdb.org/t/p/w342/nxy9fg1rT853P7zP7ZQGqRimiCS.jpg"
+      "description": "Si Futurama te conquistó, esta animación para adultos mezcla aventura multiversal y existencialismo con la misma ambición.\n\nPoco conocidas",
+      "releaseInfo": "2023",
+      "poster": "https://image.tmdb.org/t/p/w342/2tgXQ9NU48mNgpsEWfyVzTb2Ho8.jpg"
     }
   ]
 }

@@ -1,22 +1,58 @@
 {
   "metas": [
     {
+      "id": "tt1358522",
+      "type": "series",
+      "name": "Ladrón de guante blanco",
+      "posterShape": "poster",
+      "description": "Un ladrón de guante blanco y el agente que lo atrapó forman una alianza forzada llena de ingenio en Nueva York.\n\nPara ver en pareja",
+      "releaseInfo": "2009",
+      "poster": "https://image.tmdb.org/t/p/w342/zBPtDQhzQIul3q1URdaNt51Kuw8.jpg"
+    },
+    {
+      "id": "tt4276618",
+      "type": "series",
+      "name": "Cormoran Strike (C.B. Strike)",
+      "posterShape": "poster",
+      "description": "Si te gustó Palomas negras, este detective privado londinense resuelve casos con la paciencia clásica de la deducción.\n\nPara ver en pareja",
+      "releaseInfo": "2017",
+      "poster": "https://image.tmdb.org/t/p/w342/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg"
+    },
+    {
+      "id": "tt1489428",
+      "type": "series",
+      "name": "Justified: La ley de Raylan",
+      "posterShape": "poster",
+      "description": "Un alguacil de Kentucky que imparte justicia a su manera encabeza este crimen con diálogo afilado y pulso de western moderno.\n\nPara ver en pareja",
+      "releaseInfo": "2010",
+      "poster": "https://image.tmdb.org/t/p/w342/ie1quhMk09lDtvtAyQAHTu09R9Z.jpg"
+    },
+    {
+      "id": "tt13918776",
+      "type": "series",
+      "name": "El agente nocturno",
+      "posterShape": "poster",
+      "description": "Si te atrapó Palomas negras, aquí un agente del FBI y una experta en ciberseguridad destapan una conspiración política contra reloj.\n\nPara ver en pareja",
+      "releaseInfo": "2023",
+      "poster": "https://image.tmdb.org/t/p/w342/gIzqJ74h9AK82eId2dE91muZdwk.jpg"
+    },
+    {
+      "id": "tt8064302",
+      "type": "series",
+      "name": "Muertos para mí",
+      "posterShape": "poster",
+      "description": "Una viuda sin filtro y su extraña nueva amiga investigan un atropello con humor negro y mucha química entre ellas.\n\nPara ver en pareja",
+      "releaseInfo": "2019",
+      "poster": "https://image.tmdb.org/t/p/w342/3TpJMdoCBFg2bMuEFOuvd0c1wPT.jpg"
+    },
+    {
       "id": "tt1888075",
       "type": "series",
       "name": "Crimen en el paraíso",
       "posterShape": "poster",
-      "description": "Un detective inglés resuelve crímenes en una isla caribeña, puro misterio de pistas al estilo clásico que te atrapa.\n\nPara ver en pareja",
+      "description": "Un detective inglés resuelve asesinatos isleños al puro estilo whodunit, con humor seco perfecto para ver juntos.\n\nPara ver en pareja",
       "releaseInfo": "2011",
       "poster": "https://image.tmdb.org/t/p/w342/kczDRg492d3Iy6v4KraPVQ5ebhz.jpg"
-    },
-    {
-      "id": "tt2294189",
-      "type": "series",
-      "name": "La caza",
-      "posterShape": "poster",
-      "description": "Gillian Anderson persigue a un asesino en serie en Belfast, un thriller psicológico de gato y ratón bien tenso.\n\nPara ver en pareja",
-      "releaseInfo": "2013",
-      "poster": "https://image.tmdb.org/t/p/w342/kR26GXWD98DPv0RKI7DJqMbtBFQ.jpg"
     }
   ]
 }

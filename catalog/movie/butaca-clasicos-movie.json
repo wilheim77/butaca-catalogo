@@ -1,29 +1,38 @@
 {
   "metas": [
     {
+      "id": "tt0088846",
+      "type": "movie",
+      "name": "Brazil",
+      "posterShape": "poster",
+      "description": "Te espera una sátira distópica y de humor negro de Terry Gilliam, con una burocracia opresiva que asfixia a un hombre corriente.\n\nClásicos que te faltan",
+      "releaseInfo": "1985",
+      "poster": "https://image.tmdb.org/t/p/w342/x7N8ZbCw7ojT8XbvoeGL0LXTK8E.jpg"
+    },
+    {
       "id": "tt0057565",
       "type": "movie",
       "name": "El infierno del odio",
       "posterShape": "poster",
-      "description": "Kurosawa dirige un thriller de secuestro y chantaje con la tensión moral del mejor cine negro.\n\nClásicos que te faltan",
+      "description": "Te lleva Kurosawa a un thriller de secuestro y chantaje, donde un empresario debe decidir cuánto vale pagar un rescate.\n\nClásicos que te faltan",
       "releaseInfo": "1963",
       "poster": "https://image.tmdb.org/t/p/w342/9c87PSaPcoZzAGbJKQLAcYiqGRy.jpg"
     },
     {
-      "id": "tt0056058",
+      "id": "tt0087553",
       "type": "movie",
-      "name": "Harakiri",
+      "name": "Los gritos del silencio",
       "posterShape": "poster",
-      "description": "Un samurái japonés narra en flashback la historia de honor, pobreza y venganza que define su destino.\n\nClásicos que te faltan",
-      "releaseInfo": "1962",
-      "poster": "https://image.tmdb.org/t/p/w342/6Cw2LJzt6jRALHystjzWazeB4Pg.jpg"
+      "description": "Si te marcó Apocalypse Now, aquí tienes el horror de la guerra visto por un periodista atrapado en Camboya.\n\nClásicos que te faltan",
+      "releaseInfo": "1984",
+      "poster": "https://image.tmdb.org/t/p/w342/qo5q1bZI1kCPOZroV1Fx5f1ozAU.jpg"
     },
     {
       "id": "tt0095327",
       "type": "movie",
       "name": "La tumba de las luciérnagas",
       "posterShape": "poster",
-      "description": "Dos hermanos japoneses luchan por sobrevivir al hambre y los bombardeos en el Japón de la Segunda Guerra Mundial.\n\nClásicos que te faltan",
+      "description": "Te lleva una animación japonesa sobre dos hermanos que luchan por sobrevivir entre los bombardeos de la Segunda Guerra Mundial.\n\nClásicos que te faltan",
       "releaseInfo": "1988",
       "poster": "https://image.tmdb.org/t/p/w342/xTPa9c7Bgdq1BlZee24QeIx0jyR.jpg"
     },
@@ -32,16 +41,25 @@
       "type": "movie",
       "name": "Masacre (Ven y mira)",
       "posterShape": "poster",
-      "description": "Elem Klimov filma el horror de la ocupación nazi en el frente soviético con una crudeza bélica brutal.\n\nClásicos que te faltan",
+      "description": "Te sumerges con un joven que se suma a la resistencia soviética y presencia los horrores nazis en la Segunda Guerra Mundial.\n\nClásicos que te faltan",
       "releaseInfo": "1985",
       "poster": "https://image.tmdb.org/t/p/w342/j2hzNkmwYT184eP9qYdjViiYxCO.jpg"
+    },
+    {
+      "id": "tt0056058",
+      "type": "movie",
+      "name": "Harakiri",
+      "posterShape": "poster",
+      "description": "Un samurái te pide permiso para hacerse el harakiri y antes cuenta, en flashback, la historia que lo llevó hasta ahí.\n\nClásicos que te faltan",
+      "releaseInfo": "1962",
+      "poster": "https://image.tmdb.org/t/p/w342/6Cw2LJzt6jRALHystjzWazeB4Pg.jpg"
     },
     {
       "id": "tt0074958",
       "type": "movie",
       "name": "Network, un mundo implacable",
       "posterShape": "poster",
-      "description": "Una sátira feroz sobre la televisión y la manipulación mediática, con Peter Finch al frente del reparto.\n\nClásicos que te faltan",
+      "description": "Te espera una sátira feroz sobre la televisión y la manipulación de audiencias, con un presentador que pierde la cabeza en directo.\n\nClásicos que te faltan",
       "releaseInfo": "1976",
       "poster": "https://image.tmdb.org/t/p/w342/r8CrxsvFK8JIBUpIZX0rBmojsC9.jpg"
     }

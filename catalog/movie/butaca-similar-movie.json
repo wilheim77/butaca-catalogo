@@ -1,85 +1,94 @@
 {
   "metas": [
     {
-      "id": "tt31121295",
+      "id": "tt2872718",
       "type": "movie",
-      "name": "Deep Cover: Actores encubiertos",
+      "name": "Nightcrawler",
       "posterShape": "poster",
-      "description": "Si te encantó El golpe: una banda se infiltra en el crimen organizado londinense con ingenio y comedia.\n\nSimilar a tus gustos",
-      "releaseInfo": "2025",
-      "poster": "https://image.tmdb.org/t/p/w342/dpLNAIU8AjAxw39fZfSDt2AiwMs.jpg"
+      "description": "Si te gustó Harry el sucio: un antihéroe sin escrúpulos que convierte el crimen nocturno de Los Ángeles en su negocio.\n\nSimilar a tus gustos",
+      "releaseInfo": "2014",
+      "poster": "https://image.tmdb.org/t/p/w342/prNsmrvXbLaFDq8p5XHBMowhd9A.jpg"
     },
     {
-      "id": "tt0088846",
+      "id": "tt1823672",
       "type": "movie",
-      "name": "Brazil",
+      "name": "Chappie",
       "posterShape": "poster",
-      "description": "Una distopía burocrática y satírica de Terry Gilliam, con el humor negro y las ideas que tanto disfrutas.\n\nSimilar a tus gustos",
-      "releaseInfo": "1985",
-      "poster": "https://image.tmdb.org/t/p/w342/x7N8ZbCw7ojT8XbvoeGL0LXTK8E.jpg"
+      "description": "Si te atraparon Terminator y Terminator 2, prueba este androide policial futurista que empieza a pensar y sentir por sí mismo.\n\nSimilar a tus gustos",
+      "releaseInfo": "2015",
+      "poster": "https://image.tmdb.org/t/p/w342/GuabnX1FmuDuvEFq7RJY0EnnUH.jpg"
     },
     {
-      "id": "tt0072684",
+      "id": "tt39390497",
       "type": "movie",
-      "name": "Barry Lyndon",
+      "name": "La captura",
       "posterShape": "poster",
-      "description": "Si te atrapó La naranja mecánica: Kubrick narra un ascenso social del siglo XVIII con igual precisión visual.\n\nSimilar a tus gustos",
-      "releaseInfo": "1975",
-      "poster": "https://image.tmdb.org/t/p/w342/x28u4tvapVCPaVWHyvrEyLZWyk8.jpg"
-    },
-    {
-      "id": "tt2584384",
-      "type": "movie",
-      "name": "Jojo Rabbit",
-      "posterShape": "poster",
-      "description": "Sátira bélica con humor negro: un niño en la Alemania nazi y un amigo imaginario muy particular.\n\nSimilar a tus gustos",
-      "releaseInfo": "2019",
-      "poster": "https://image.tmdb.org/t/p/w342/5KRPe0XObWOVGVzDaGSAxG2w8bd.jpg"
+      "description": "Si te gustó Harry el sucio: una persecución real contra el Chapo Guzmán, con la tensión de una captura contra reloj.\n\nSimilar a tus gustos",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/my8euQR37XeJ8lfLz3XgBR03R45.jpg"
     },
     {
       "id": "tt2948372",
       "type": "movie",
       "name": "Soul",
       "posterShape": "poster",
-      "description": "Del director de Del revés: Pixar vuelve a explorar la identidad y el sentido de la vida con ternura.\n\nSimilar a tus gustos",
+      "description": "De Pete Docter, el director al que ya le diste un 9: una fantasía animada sobre encontrar sentido a la vida.\n\nSimilar a tus gustos",
       "releaseInfo": "2020",
       "poster": "https://image.tmdb.org/t/p/w342/xJ7MCAy4oCLerPo3JjnB8lKOhl4.jpg"
+    },
+    {
+      "id": "tt0364569",
+      "type": "movie",
+      "name": "Old Boy",
+      "posterShape": "poster",
+      "description": "Thriller surcoreano de Park Chan-wook sobre un hombre que busca venganza tras quince años de encierro sin explicación.\n\nSimilar a tus gustos",
+      "releaseInfo": "2003",
+      "poster": "https://image.tmdb.org/t/p/w342/45kRW1xgTq3QrZltL9mY9e9iYkH.jpg"
+    },
+    {
+      "id": "tt3011894",
+      "type": "movie",
+      "name": "Relatos salvajes",
+      "posterShape": "poster",
+      "description": "Una antología de historias cortas con humor negro, cada una con su propio mundo violento y absurdo.\n\nSimilar a tus gustos",
+      "releaseInfo": "2014",
+      "poster": "https://image.tmdb.org/t/p/w342/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg"
     },
     {
       "id": "tt32654916",
       "type": "movie",
       "name": "Soulm8te",
       "posterShape": "poster",
-      "description": "Si te marcó Alien: un robot con IA y la soledad tras una pérdida se tuercen en terror.\n\nSimilar a tus gustos",
+      "description": "Si te encantó Aliens: El regreso, aquí un androide con IA se convierte en algo más oscuro de lo esperado.\n\nSimilar a tus gustos",
       "releaseInfo": "2026",
       "poster": "https://image.tmdb.org/t/p/w342/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg"
     },
     {
-      "id": "tt0087843",
+      "id": "tt2584384",
       "type": "movie",
-      "name": "Érase una vez en América",
+      "name": "Jojo Rabbit",
       "posterShape": "poster",
-      "description": "Epopeya criminal con Robert De Niro: décadas de amistad, ambición y violencia en el Nueva York del siglo XX.\n\nSimilar a tus gustos",
-      "releaseInfo": "1984",
-      "poster": "https://image.tmdb.org/t/p/w342/u4VnqaxINtKVscmdldZsBojU6jm.jpg"
+      "description": "Sátira bélica de la Segunda Guerra Mundial con un niño y su peculiar amigo imaginario, llena de humor negro.\n\nSimilar a tus gustos",
+      "releaseInfo": "2019",
+      "poster": "https://image.tmdb.org/t/p/w342/5KRPe0XObWOVGVzDaGSAxG2w8bd.jpg"
     },
     {
       "id": "tt14614892",
       "type": "movie",
       "name": "Dragon Ball Super: Super Hero",
       "posterShape": "poster",
-      "description": "Goku y compañía se enfrentan a nuevos androides en esta aventura de acción y ciencia ficción de Dragon Ball.\n\nSimilar a tus gustos",
+      "description": "Nueva película de Dragon Ball con androides futuristas que se enfrentan a Piccolo y Gohan, pura acción de poderes.\n\nSimilar a tus gustos",
       "releaseInfo": "2022",
       "poster": "https://image.tmdb.org/t/p/w342/dZH9gp0XQnjzYRYMGSwateGIXlB.jpg"
     },
     {
-      "id": "tt0092067",
+      "id": "tt0087843",
       "type": "movie",
-      "name": "El castillo en el cielo",
+      "name": "Érase una vez en América",
       "posterShape": "poster",
-      "description": "Miyazaki te lleva a una ciudad flotante con piratas del cielo y una huérfana en busca de un cristal mítico.\n\nSimilar a tus gustos",
-      "releaseInfo": "1986",
-      "poster": "https://image.tmdb.org/t/p/w342/6EkloGi5FUtPLZl5NtGvVGIfX0B.jpg"
+      "description": "Épica criminal de Sergio Leone sobre dos amigos judíos que ascienden entre el crimen organizado de Nueva York.\n\nSimilar a tus gustos",
+      "releaseInfo": "1984",
+      "poster": "https://image.tmdb.org/t/p/w342/u4VnqaxINtKVscmdldZsBojU6jm.jpg"
     }
   ]
 }

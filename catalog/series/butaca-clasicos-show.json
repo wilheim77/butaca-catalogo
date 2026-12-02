@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Hotel Fawlty",
       "posterShape": "poster",
-      "description": "John Cleese, al que ya le diste un 10, protagoniza este sitcom sobre un hotelero histérico y su personal caótico.\n\nClásicos que te faltan",
+      "description": "De John Cleese, al que diste un 10 con La vida de Brian, llega un hotel con un dueño siempre furioso.\n\nClásicos que te faltan",
       "releaseInfo": "1975",
       "poster": "https://image.tmdb.org/t/p/w342/tvTYIjujN87dcKAmSLqcvAahykH.jpg"
     },
@@ -14,27 +14,54 @@
       "type": "series",
       "name": "La víbora negra",
       "posterShape": "poster",
-      "description": "Rowan Atkinson encabeza esta sátira histórica mordaz ambientada en guerras y cortes reales, con Hugh Laurie en el reparto.\n\nClásicos que te faltan",
+      "description": "Rowan Atkinson da vida a cuatro personajes distintos en esta sátira de humor negro ambientada en la corte y el ejército.\n\nClásicos que te faltan",
       "releaseInfo": "1983",
       "poster": "https://image.tmdb.org/t/p/w342/owlFxxbr8K9HLJXvWQMQBRPFPjO.jpg"
     },
     {
-      "id": "tt0096684",
+      "id": "tt0056751",
       "type": "series",
-      "name": "A través del tiempo",
+      "name": "Doctor Who",
       "posterShape": "poster",
-      "description": "Un científico salta sin control por distintas épocas intentando corregir el pasado, puro viaje en el tiempo conceptual.\n\nClásicos que te faltan",
-      "releaseInfo": "1989",
-      "poster": "https://image.tmdb.org/t/p/w342/7GOEts6xhhbljqkUqSmTt2Nqbzb.jpg"
+      "description": "Un viajero del tiempo explora el universo en su nave TARDIS, con la mitología que empezó toda una saga británica.\n\nClásicos que te faltan",
+      "releaseInfo": "1963",
+      "poster": "https://image.tmdb.org/t/p/w342/xinqAmYrZ1TEwowcQhgTkZVtVE0.jpg"
+    },
+    {
+      "id": "tt0229888",
+      "type": "series",
+      "name": "El Chapulín Colorado",
+      "posterShape": "poster",
+      "description": "Parodia mexicana de los superhéroes creada por Chespirito, con un héroe torpe que siempre acaba metido en líos.\n\nClásicos que te faltan",
+      "releaseInfo": "1973",
+      "poster": "https://image.tmdb.org/t/p/w342/rcLjSvfQVxE27TidowGra2A3aYq.jpg"
+    },
+    {
+      "id": "tt0229889",
+      "type": "series",
+      "name": "El Chavo del Ocho",
+      "posterShape": "poster",
+      "description": "Sitcom mexicana de Chespirito sobre un niño que vive en una vecindad, con el mismo pulso episódico que disfrutas en los sitcoms.\n\nClásicos que te faltan",
+      "releaseInfo": "1973",
+      "poster": "https://image.tmdb.org/t/p/w342/d2xJ6xmrchmnVL0S9gsbiGHskxp.jpg"
     },
     {
       "id": "tt0094535",
       "type": "series",
       "name": "Enano rojo",
       "posterShape": "poster",
-      "description": "Una sitcom espacial británica sobre el último humano vivo, un holograma sarcástico y un gato evolucionado como tripulación.\n\nClásicos que te faltan",
+      "description": "Un astronauta despierta tres millones de años después, solo con un holograma y un gato humanizado, en esta sitcom espacial.\n\nClásicos que te faltan",
       "releaseInfo": "1988",
       "poster": "https://image.tmdb.org/t/p/w342/cU9RFlyvJXbzyCzCGRqRmZrTDZU.jpg"
+    },
+    {
+      "id": "tt0096684",
+      "type": "series",
+      "name": "A través del tiempo",
+      "posterShape": "poster",
+      "description": "Un científico salta entre distintas épocas del pasado, sin saber nunca en qué cuerpo o momento aparecerá después.\n\nClásicos que te faltan",
+      "releaseInfo": "1989",
+      "poster": "https://image.tmdb.org/t/p/w342/7GOEts6xhhbljqkUqSmTt2Nqbzb.jpg"
     }
   ]
 }

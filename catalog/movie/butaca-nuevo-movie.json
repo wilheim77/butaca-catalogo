@@ -1,49 +1,58 @@
 {
   "metas": [
     {
-      "id": "tt0049406",
+      "id": "tt0072684",
       "type": "movie",
-      "name": "Atraco perfecto",
+      "name": "Barry Lyndon",
       "posterShape": "poster",
-      "description": "Del mismo Kubrick que te atrapó con La naranja mecánica, aquí dirige un atraco noir contado en fragmentos que vas recomponiendo.\n\nAlgo nuevo",
-      "releaseInfo": "1956",
-      "poster": "https://image.tmdb.org/t/p/w342/1NL92xMCQRK254IVSPkpsG0ErZG.jpg"
+      "description": "De Kubrick, al que le diste un 10 con La naranja mecánica, un drama histórico del siglo XVIII minucioso y elegante.\n\nAlgo nuevo",
+      "releaseInfo": "1975",
+      "poster": "https://image.tmdb.org/t/p/w342/x28u4tvapVCPaVWHyvrEyLZWyk8.jpg"
+    },
+    {
+      "id": "tt0369702",
+      "type": "movie",
+      "name": "Mar adentro",
+      "posterShape": "poster",
+      "description": "De Amenábar, al que le diste un 9, un drama español íntimo sobre la lucha por decidir sobre la propia vida.\n\nAlgo nuevo",
+      "releaseInfo": "2004",
+      "poster": "https://image.tmdb.org/t/p/w342/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+    },
+    {
+      "id": "tt11378946",
+      "type": "movie",
+      "name": "Michael",
+      "posterShape": "poster",
+      "description": "Biopic basado en hechos reales sobre la ambición y las luchas de Michael Jackson en los años setenta, dirigido por Antoine Fuqua.\n\nAlgo nuevo",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg"
+    },
+    {
+      "id": "tt0405094",
+      "type": "movie",
+      "name": "La vida de los otros",
+      "posterShape": "poster",
+      "description": "Drama de espionaje en el Berlín de la Guerra Fría, con un agente de la Stasi vigilando a una pareja de artistas.\n\nAlgo nuevo",
+      "releaseInfo": "2006",
+      "poster": "https://image.tmdb.org/t/p/w342/huApj1ufTmVTDcKqi2SY3zmqcyJ.jpg"
     },
     {
       "id": "tt2582802",
       "type": "movie",
       "name": "Whiplash",
       "posterShape": "poster",
-      "description": "Te meterá en un duelo de voluntades entre un batería novato y un profesor despiadado, encerrado en una sala de ensayo.\n\nAlgo nuevo",
+      "description": "Drama musical con tensión de thriller sobre un batería de jazz obsesionado con la perfección y un profesor implacable.\n\nAlgo nuevo",
       "releaseInfo": "2014",
       "poster": "https://image.tmdb.org/t/p/w342/uy36CPy5ARuC8qrH8Esg2ndFyJ5.jpg"
     },
     {
-      "id": "tt0022100",
+      "id": "tt0049406",
       "type": "movie",
-      "name": "M, el vampiro de Düsseldorf",
+      "name": "Atraco perfecto",
       "posterShape": "poster",
-      "description": "Clásico alemán de 1931: la caza de un asesino en serie con el pulso de investigación que te atrapa en cine negro.\n\nAlgo nuevo",
-      "releaseInfo": "1931",
-      "poster": "https://image.tmdb.org/t/p/w342/drwll2kXZpmRYBEtWMWZbHcFkJF.jpg"
-    },
-    {
-      "id": "tt0364569",
-      "type": "movie",
-      "name": "Old Boy",
-      "posterShape": "poster",
-      "description": "Coreano de Park Chan-wook: un hombre busca venganza tras quince años de encierro, con ese humor negro retorcido que tanto disfrutas.\n\nAlgo nuevo",
-      "releaseInfo": "2003",
-      "poster": "https://image.tmdb.org/t/p/w342/45kRW1xgTq3QrZltL9mY9e9iYkH.jpg"
-    },
-    {
-      "id": "tt0338564",
-      "type": "movie",
-      "name": "Juego sucio (Infernal Affairs)",
-      "posterShape": "poster",
-      "description": "Thriller de Hong Kong que te atrapa: un policía infiltrado en la mafia y un topo infiltrado en la policía, tensión pura.\n\nAlgo nuevo",
-      "releaseInfo": "2002",
-      "poster": "https://image.tmdb.org/t/p/w342/mysrlEo9tI97grfucr75fRwrTcf.jpg"
+      "description": "Otro Kubrick, al que le diste un 10 con La naranja mecánica: un atraco de hipódromo que planea hasta el último detalle.\n\nAlgo nuevo",
+      "releaseInfo": "1956",
+      "poster": "https://image.tmdb.org/t/p/w342/1NL92xMCQRK254IVSPkpsG0ErZG.jpg"
     }
   ]
 }

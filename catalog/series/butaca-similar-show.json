@@ -1,11 +1,38 @@
 {
   "metas": [
     {
+      "id": "tt2243973",
+      "type": "series",
+      "name": "Hannibal",
+      "posterShape": "poster",
+      "description": "Un analista del FBI que empatiza con psicópatas para entenderlos, puro thriller criminal con densidad psicológica.\n\nSimilar a tus gustos",
+      "releaseInfo": "2013",
+      "poster": "https://image.tmdb.org/t/p/w342/pbV2eLnKSIm1epSZt473UYfqaeZ.jpg"
+    },
+    {
+      "id": "tt0441059",
+      "type": "series",
+      "name": "Kaamelott",
+      "posterShape": "poster",
+      "description": "Comedia francesa en clave sitcom sobre el día a día del Rey Arturo y sus caballeros, con humor negro y satírico.\n\nSimilar a tus gustos",
+      "releaseInfo": "2005",
+      "poster": "https://image.tmdb.org/t/p/w342/oy6ZhZd8zGjrJrPjCBCIc4bk5Qz.jpg"
+    },
+    {
+      "id": "tt3398228",
+      "type": "series",
+      "name": "BoJack Horseman",
+      "posterShape": "poster",
+      "description": "Animación adulta y satírica sobre un actor-caballo cínico que repasa con humor negro los excesos de Hollywood.\n\nSimilar a tus gustos",
+      "releaseInfo": "2014",
+      "poster": "https://image.tmdb.org/t/p/w342/6JFWzlChcGgLiIUo2COgNlWGFKy.jpg"
+    },
+    {
       "id": "tt26737616",
       "type": "series",
       "name": "PLUTO",
       "posterShape": "poster",
-      "description": "Animación japonesa de misterio: un inspector investiga asesinatos de robots con dilemas éticos sobre la inteligencia artificial.\n\nSimilar a tus gustos",
+      "description": "Anime de ciencia ficción sobre un inspector que investiga el asesinato de robots avanzados, con dilemas éticos de por medio.\n\nSimilar a tus gustos",
       "releaseInfo": "2023",
       "poster": "https://image.tmdb.org/t/p/w342/8DqP9r1yQIlQlF1GyU8il5fhgk1.jpg"
     },
@@ -14,16 +41,25 @@
       "type": "series",
       "name": "Ergo Proxy",
       "posterShape": "poster",
-      "description": "Anime de misterio y distopía: androides, amnesia y una ciudad cerrada que oculta secretos oscuros.\n\nSimilar a tus gustos",
+      "description": "Anime distópico con androides y una ciudad cerrada bajo estrictas leyes, puro misterio de ciencia ficción con atmósfera.\n\nSimilar a tus gustos",
       "releaseInfo": "2006",
       "poster": "https://image.tmdb.org/t/p/w342/rObNchuE0AHF6KSsA5bVxpj2Lre.jpg"
+    },
+    {
+      "id": "tt0857297",
+      "type": "series",
+      "name": "Welcome to the NHK",
+      "posterShape": "poster",
+      "description": "Anime de comedia con un recluso convencido de una conspiración, mezcla de humor negro y sátira social.\n\nSimilar a tus gustos",
+      "releaseInfo": "2006",
+      "poster": "https://image.tmdb.org/t/p/w342/5iXnyp9zQb3tNTSOXn0rAJOlxu0.jpg"
     },
     {
       "id": "tt8291284",
       "type": "series",
       "name": "The Peripheral",
       "posterShape": "poster",
-      "description": "Ciencia ficción basada en novela: viajes entre realidades y una trama con máquinas de tiempo e inteligencia artificial.\n\nSimilar a tus gustos",
+      "description": "Ciencia ficción basada en novela sobre una joven que accede a un futuro lejano mediante realidad virtual y androides.\n\nSimilar a tus gustos",
       "releaseInfo": "2022",
       "poster": "https://image.tmdb.org/t/p/w342/aCObyETnCoLrPQasvypmER1r2xE.jpg"
     },
@@ -32,27 +68,9 @@
       "type": "series",
       "name": "El Asombroso Circo Digital",
       "posterShape": "poster",
-      "description": "Animación de humor negro y existencialismo: humanos atrapados en un mundo virtual gobernado por una IA caprichosa.\n\nSimilar a tus gustos",
+      "description": "Animación adulta y surrealista sobre humanos atrapados en un mundo virtual gobernado por una IA caprichosa, con humor negro existencial.\n\nSimilar a tus gustos",
       "releaseInfo": "2023",
-      "poster": "https://image.tmdb.org/t/p/w342/uJ1nT3Ez5te1zStsj7DFYFLx8gY.jpg"
-    },
-    {
-      "id": "tt21056886",
-      "type": "series",
-      "name": "Planeta de recolectores",
-      "posterShape": "poster",
-      "description": "Una tripulación varada en un planeta alienígena y hermoso debe sobrevivir en esta animación de ciencia ficción para adultos.\n\nSimilar a tus gustos",
-      "releaseInfo": "2023",
-      "poster": "https://image.tmdb.org/t/p/w342/iMGhp7CG8pwt3o5VdeVjUEvhzfT.jpg"
-    },
-    {
-      "id": "tt7222086",
-      "type": "series",
-      "name": "Made in Abyss",
-      "posterShape": "poster",
-      "description": "Una huérfana explora un abismo lleno de misterios y reliquias en busca de respuestas sobre su madre.\n\nSimilar a tus gustos",
-      "releaseInfo": "2017",
-      "poster": "https://image.tmdb.org/t/p/w342/4Bh9qzB1Kau4RDaVQXVFdoJ0HcE.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/dFJ2KYmb6cr4VIjfyz3KiI4wGdq.jpg"
     }
   ]
 }

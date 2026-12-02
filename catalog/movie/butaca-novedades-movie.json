@@ -1,67 +1,58 @@
 {
   "metas": [
     {
-      "id": "tt2056785",
+      "id": "tt15799564",
       "type": "movie",
-      "name": "Wildwood: El Bosque Salvaje",
+      "name": "Wild Horse Nine",
       "posterShape": "poster",
-      "description": "Dirigida por Travis Knight, te lleva a un bosque mágico en stop motion donde Prue busca rescatar a su hermano secuestrado.\n\nNovedades",
+      "description": "Comedia criminal con Malkovich, Rockwell y Buscemi: espías de la CIA con el tono satírico y negro que tanto disfrutas.\n\nNovedades",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg"
     },
     {
-      "id": "tt36983905",
+      "id": "tt32333324",
       "type": "movie",
-      "name": "El hombre que desafió al rey",
+      "name": "Batman: El ocaso del Caballero Oscuro - Primera parte",
       "posterShape": "poster",
-      "description": "Dirigida por Paul Greengrass, un campesino medieval se convierte en líder de una rebelión contra el rey Ricardo II.\n\nNovedades",
+      "description": "Adaptación animada del clásico cómic de Batman, con Bruce Wayne al límite enfrentando a toda su galería de villanos.\n\nNovedades",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/rveEjlQQ0LlyyPk8ev2pHBmQPZZ.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/fXvnylD29aoKx4ai3wBlHRXMSVp.jpg"
     },
     {
-      "id": "tt1756855",
+      "id": "tt11995650",
       "type": "movie",
-      "name": "Coyote vs. Acme",
+      "name": "Yo soy Rocky",
       "posterShape": "poster",
-      "description": "El Coyote contrata a un abogado humano para demandar a ACME, una sátira judicial que mezcla animación y acción real.\n\nNovedades",
+      "description": "La historia real de Stallone peleando por rodar Rocky: boxeo, Filadelfia y una determinación a prueba de rechazos constantes.\n\nNovedades",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/vWFz9spZFBkJvForuYrKK2ntOLB.jpg"
-    },
-    {
-      "id": "tt45368240",
-      "type": "movie",
-      "name": "Puedes verlo todo",
-      "posterShape": "poster",
-      "description": "Dirigido por Nathan Fielder, un retrato íntimo de Elizabeth Holmes que se convierte en un viaje insólito de tres años.\n\nNovedades",
-      "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg"
-    },
-    {
-      "id": "tt34385135",
-      "type": "movie",
-      "name": "Zona cero",
-      "posterShape": "poster",
-      "description": "Del director surcoreano Yeon Sang-ho, un virus mutante se libera en una conferencia de biotecnología y lo cambia todo en horas.\n\nNovedades",
-      "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/xGgRmpAVe1jmkZp5Z3SS4cKeMvp.jpg"
-    },
-    {
-      "id": "tt6262770",
-      "type": "movie",
-      "name": "Tenzing",
-      "posterShape": "poster",
-      "description": "Ambientada en los años 50, sigue la arriesgada expedición de un hombre por ser el primero en coronar el Everest.\n\nNovedades",
-      "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/5i3qw2aDNQP6SWl2hNQaiIoUYHE.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg"
     },
     {
       "id": "tt31349844",
       "type": "movie",
       "name": "Entrega al límite",
       "posterShape": "poster",
-      "description": "Un exsoldado y su compañera corren contrarreloj con una entrega médica crucial, perseguidos por un cártel despiadado.\n\nNovedades",
+      "description": "Alan Ritchson, el actor de Reacher, protagoniza esta carrera contrarreloj contra un cártel en clave de acción y suspense.\n\nNovedades",
       "releaseInfo": "2026",
       "poster": "https://image.tmdb.org/t/p/w342/pmjSjZtFOYDWhAs4B2AbBE8hTQf.jpg"
+    },
+    {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "En el corazón de la bestia",
+      "posterShape": "poster",
+      "description": "Brad Pitt como militar de élite luchando por sobrevivir en la naturaleza salvaje de Alaska tras un accidente aéreo.\n\nNovedades",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/ya8iLCNyoVpBO7B7JrNJVj3g7tK.jpg"
+    },
+    {
+      "id": "tt32338669",
+      "type": "movie",
+      "name": "El motín",
+      "posterShape": "poster",
+      "description": "Jason Statham, acorralado y acusado de un crimen que no cometió, se lanza a desenmascarar una conspiración internacional.\n\nNovedades",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/5zmLk7K4wHWG68OlniFzrNrZjJE.jpg"
     }
   ]
 }

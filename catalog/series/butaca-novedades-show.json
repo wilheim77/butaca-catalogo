@@ -1,58 +1,67 @@
 {
   "metas": [
     {
-      "id": "tt35854736",
-      "type": "series",
-      "name": "Avatar: Los Siete Refugios",
-      "posterShape": "poster",
-      "description": "Del cocreador de Avatar: La Leyenda de Aang, te espera un mundo post-apocalíptico con mitología propia y una nueva Avatar.\n\nNovedades",
-      "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/7B8LtDGwnGcfAtboneaKj7f3PSH.jpg"
-    },
-    {
-      "id": "tt34991493",
-      "type": "series",
-      "name": "Rancho Dutton",
-      "posterShape": "poster",
-      "description": "Rip y Beth Dutton te llevan a un nuevo imperio ganadero en Texas, con el mismo pulso criminal y familiar.\n\nNovedades",
-      "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/7dAzAtmmfHeW5H6xxuukXsBBfzH.jpg"
-    },
-    {
       "id": "tt33539520",
       "type": "series",
       "name": "Neagley",
       "posterShape": "poster",
-      "description": "Spin-off del universo de Reacher que te sitúa en Chicago, siguiendo a una investigadora privada que busca justicia tras una muerte.\n\nNovedades",
+      "description": "Spin-off del universo de Reacher centrado en Frances Neagley, investigadora implacable en busca de justicia en Chicago.\n\nNovedades",
       "releaseInfo": "2026",
       "poster": "https://image.tmdb.org/t/p/w342/cHXJPFDqKYY0fQZZVEMLFspfwI0.jpg"
+    },
+    {
+      "id": "tt23148340",
+      "type": "series",
+      "name": "Crystal Lake",
+      "posterShape": "poster",
+      "description": "Serie que indaga en el pasado de Pam Voorhees, un retrato psicológico del origen de un icónico asesino.\n\nNovedades",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/3ENhExiD2fcjk5FX0AcAXcvLu9N.jpg"
+    },
+    {
+      "id": "tt27497393",
+      "type": "series",
+      "name": "Stuart no consigue salvar el universo",
+      "posterShape": "poster",
+      "description": "Spin-off de The Big Bang Theory con Stuart Bloom liado en un caos multiverso tras romper un invento de Sheldon y Leonard.\n\nNovedades",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/a2BVGU3Uf30wJFfRBr2G9T8S6bi.jpg"
     },
     {
       "id": "tt42127457",
       "type": "series",
       "name": "Agente Kim reactivado",
       "posterShape": "poster",
-      "description": "Un padre que fue agente encubierto recupera sus habilidades para encontrar a su hija desaparecida, en clave de thriller coreano.\n\nNovedades",
+      "description": "Un agente encubierto retirado vuelve a la acción para buscar a su hija, con el pulso de un thriller de espías.\n\nNovedades",
       "releaseInfo": "2026",
       "poster": "https://image.tmdb.org/t/p/w342/eKJNWq4akdrviR9qEF6xPhzKQU.jpg"
     },
     {
-      "id": "tt39395275",
+      "id": "tt35854736",
       "type": "series",
-      "name": "Dragon Ball Super: Beerus",
+      "name": "Avatar: Los Siete Refugios",
       "posterShape": "poster",
-      "description": "Beerus despierta como nuevo rival de Goku: la continuación directa de la saga de Dragon Ball que ya disfrutas.\n\nNovedades",
+      "description": "Nueva etapa del universo Avatar, con una joven maestra Tierra que debe asumir el manto de Avatar en un mundo post-apocalíptico.\n\nNovedades",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg"
+      "poster": "https://image.tmdb.org/t/p/w342/7B8LtDGwnGcfAtboneaKj7f3PSH.jpg"
     },
     {
       "id": "tt34771210",
       "type": "series",
       "name": "Te encontraré",
       "posterShape": "poster",
-      "description": "Un padre encarcelado injustamente por la muerte de su hijo descubre que podría seguir vivo y te lleva a su búsqueda.\n\nNovedades",
+      "description": "Sam Worthington interpreta a un hombre encarcelado injustamente que descubre que su hijo, dado por muerto, podría estar vivo.\n\nNovedades",
       "releaseInfo": "2026",
       "poster": "https://image.tmdb.org/t/p/w342/kfdFCPn5FuImr8a3TFlCC8cqHUI.jpg"
+    },
+    {
+      "id": "tt39395275",
+      "type": "series",
+      "name": "Dragon Ball Super: Beerus",
+      "posterShape": "poster",
+      "description": "Nueva entrega de Dragon Ball Super con el Dios de la Destrucción Beerus desafiando a Goku tras la derrota de Buu.\n\nNovedades",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg"
     }
   ]
 }
